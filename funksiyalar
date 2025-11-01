@@ -1,0 +1,89 @@
+# def katta_son(a,b,c):
+#     if a>b>c:
+#         return f"{a} eng kattasi"
+#     elif b>a>c:
+#         return f"{b} eng kattasi"
+#     else:
+#         return f"{c} eng kattasi"
+#     print(katta_son(1,3,5))
+
+# a=int(input("son kiriting:"))
+# def soning_kvadrati(a):
+#     return a**3
+# print(soning kvadrati(a))
+
+# a=int(input("son kiriting:"))
+# def soning_kvadrati(a):
+#     return a**3
+# print(soning kvadrati(a))
+
+# import math
+# a=int(input("son kiriting;"))
+# def faktarilon(a):
+#     return math.faktarilon(a)
+# print(faktarilon(a))
+
+# son=int(input("son kiritng:")
+#     def son_juft_toq(son):
+#  if son%2==0:
+#     return f"{son}:juft"
+# else:
+# print(son_juft_toq(son))
+
+# son_1=int(input("birinchi son:"))
+# son_2=int(input("ikkinchi son:"))
+# def sonning_arfimetika(son_1,son_2):
+#     return(son_1+son_2)/2
+# print(sonning_arfimetikason son_1,son_2))
+
+#     def sonlar_yig'indisi(sonlar):
+#     summa=sum(sonlar)
+#      return(summa)
+# print(sonlar_yig'indisi([10,20,30,40])
+      
+# def soning_kattasi(son):
+#     kattasi=min(son)
+#     return kattasi
+# print(sonning_kattasi([1,2,3,4,3]))
+
+# def sonning_kichkinasi(son):
+#     kichigi=min(son)
+#     return kichigi
+# print(sonning_kichkinasi([1,2,3,4,1])
+
+[11]
+# def sozlar_sonini_hisobla(matn):
+#     bolaklash=matn.split()
+#     sozlr_soni=len(bolakalsh)
+#     return sozlar_soni
+# print(sozlar_sonini_hisobla("salom madii"))
+[12]
+# def matn_soni(matn):
+#     soni=len(matn)
+#     return soni
+# print(matn_soni("salom"))
+[13]
+# def uzun_soz_top(matn):
+#     bolaklash = matn.split()
+#     eng_uzun = sorted(bolaklash,key=len)
+#     return eng_uzun[-1]
+# print(uzun_soz_top(["salom madiiii"])
+[14]
+# def matn(soz):
+#     sozlar=soz(-1)
+#     return sozlar
+# print(so'zning_uzunligi(soz))
+[15]
+# def sonlar_yig'indisi(sonlar):
+# summa=sum(sonlar)
+# orta_arfimertik = summa /len(sonlar)
+# return orta_arfimertik
+# print(sonlar_yig'indisi([10,20,30,])
+[16]
+# def soning_qiymati(son):
+#     for i in son range(1,son):
+#         return i
+#     print(sonning_qiymati())
+       
+
+
